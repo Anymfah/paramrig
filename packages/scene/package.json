@@ -58,10 +58,10 @@
   ],
   "dependencies": {
     "@paramrig/core": "0.1.0",
-    "three-mesh-bvh": "^0.9.14",
+    "three-mesh-bvh": "^0.10.0",
     "opentype.js": "^2.0.0",
-    "@types/three": "^0.185.4",
-    "three-bvh-csg": "^0.0.18"
+    "@types/three": "^0.187.0",
+    "three-bvh-csg": "^0.0.19"
   },
   "publishConfig": {
     "access": "public"
